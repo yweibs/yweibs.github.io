@@ -10,7 +10,7 @@ I am a Computer Science undergraduate at the **Hong Kong University of Science a
 
 My work spans medical image analysis, generative AI, programmable world models, and LLM-based agents. I enjoy connecting machine learning research with practical systems, from synthetic data pre-training to retrieval-augmented generation and physics-based simulation.
 
-[Download CV](./CV.pdf) · [GitHub](https://github.com/yweibs) · [Email](mailto:yhcloud2026@163.com)
+[GitHub](https://github.com/yweibs) · [Email](mailto:yhcloud2026@163.com)
 
 [Education](#education) · [Research](#research) · [Experience](#professional-experience) · [Awards](#selected-awards) · [Activities](#activities) · [Skills](#skills)
 
@@ -124,4 +124,4 @@ Supported **7 new students** from diverse cultural and educational backgrounds t
 
 The best way to reach me is by email: [yhcloud2026@163.com](mailto:yhcloud2026@163.com).
 
-[Download my full CV](./CV.pdf) · [View my GitHub profile](https://github.com/yweibs)
+[View my GitHub profile](https://github.com/yweibs)
