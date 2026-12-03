@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">Programmable world model system schematic</title><desc id="desc">Three stages connect observed video, structured scene parameters, and physical simulation. The graphic illustrates the system, not an experimental result.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#162e36"/><stop offset="1" stop-color="#294c50"/></linearGradient><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9" fill="none" stroke="#92b9ad" stroke-width="1.3"/></marker></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g fill="none" stroke="#45666b" stroke-width="1" opacity=".35"><path d="M0 390H720M0 350H720M0 430H720M120 480L290 290M360 480V290M600 480L430 290"/></g>
+<text x="38" y="50" fill="#adcec0" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">VIDEO TO WORLD</text>
+<text x="38" y="99" fill="#f1f6f2" font-family="Georgia,serif" font-size="34">A scene you can inspect.</text>
+<g font-family="Arial,sans-serif" font-size="23" fill="#e8f1eb">
+<rect x="36" y="139" width="190" height="204" rx="8" fill="#ffffff" fill-opacity=".04" stroke="#608085"/>
+<rect x="265" y="139" width="190" height="204" rx="8" fill="#ffffff" fill-opacity=".04" stroke="#608085"/>
+<rect x="494" y="139" width="190" height="204" rx="8" fill="#ffffff" fill-opacity=".04" stroke="#608085"/>
+<text x="55" y="175">Observed video</text><text x="285" y="175">Structured scene</text><text x="519" y="175">Simulation</text>
+</g>
+<g fill="none" stroke="#a7caba" stroke-width="2.5">
+<rect x="67" y="205" width="125" height="91" rx="5"/><path d="M79 284H180"/>
+<rect x="89" y="241" width="24" height="26" fill="#88bda7" stroke="none"/><circle cx="155" cy="259" r="10" fill="#d9c38e" stroke="none"/>
+<path d="M236 245H255M465 245H484" marker-end="url(#arrow)"/>
+<path d="M306 233L353 210L402 233L353 258Z M306 233V279L353 305L402 279V233M353 258V305"/>
+<path d="M509 299H667M524 284Q577 208 647 265" stroke="#80a69b" stroke-dasharray="5 6"/><circle cx="530" cy="276" r="11" fill="#88bda7"/><circle cx="582" cy="244" r="11" fill="#88bda7" fill-opacity=".5"/><circle cx="642" cy="263" r="11" fill="#88bda7" fill-opacity=".2"/>
+</g>
+<text x="38" y="394" fill="#e4eee7" font-family="Arial,sans-serif" font-size="24">Perception · Parameters · Physics</text>
+<text x="38" y="437" fill="#abc3bb" font-family="Arial,sans-serif" font-size="22">MuJoCo dynamics / Blender rendering</text>
+</svg>

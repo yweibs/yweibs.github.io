@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">Research report agent workflow schematic</title><desc id="desc">Research reports feed retrieval and a knowledge graph, which support evidence-linked answers. A review stage confirms report updates. This is a workflow diagram, not a screenshot.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#829d8a" stroke-width="1.3"/></marker></defs>
+<rect width="720" height="480" fill="#edf3ee"/>
+<text x="38" y="50" fill="#4d725c" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">RESEARCH REPORT AGENT</text>
+<text x="38" y="99" fill="#254535" font-family="Georgia,serif" font-size="34">Find the answer. Keep the evidence.</text>
+<g stroke="#b5c9ba" stroke-width="1.5" fill="white">
+<rect x="38" y="190" width="160" height="135" rx="7"/><rect x="264" y="146" width="192" height="97" rx="7"/><rect x="264" y="270" width="192" height="97" rx="7"/><rect x="521" y="190" width="161" height="135" rx="7"/>
+</g>
+<g fill="none" stroke="#829d8a" stroke-width="2"><path d="M198 235H227V194H254M227 235V319H254M456 194H488V235H511M456 319H488V277H511" marker-end="url(#arrow)"/><path d="M601 325V411H118V335" stroke-dasharray="5 6" marker-end="url(#arrow)"/>
+<rect x="91" y="210" width="45" height="49" rx="3"/><path d="M102 222H125M102 232H125M102 242H118"/>
+<path d="M285 169H320M285 178H312"/><circle cx="426" cy="174" r="8"/><path d="M431 180L440 188"/>
+<path d="M295 292L327 309L302 332L295 292L340 289L327 309L356 333"/><g fill="#8aab94" stroke="none"><circle cx="295" cy="292" r="5"/><circle cx="327" cy="309" r="5"/><circle cx="302" cy="332" r="5"/><circle cx="340" cy="289" r="5"/><circle cx="356" cy="333" r="5"/></g>
+<path d="M542 213H660M542 226H642M542 239H654"/><path d="M542 250H617" stroke="#478666" stroke-width="5"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="23" fill="#35553f"><text x="67" y="296">Reports</text><text x="284" y="218">Retrieval</text><text x="282" y="352">Knowledge graph</text><text x="541" y="296">Answers</text></g>
+<rect x="203" y="391" width="314" height="40" rx="20" fill="#edf3ee"/>
+<text x="360" y="418" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#55745e">Human-reviewed updates</text>
+</svg>

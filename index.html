@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yuhan Wei — Computer Science at HKUST. Selected research and projects in medical image learning, programmable world models, and AI agents.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Yuhan Wei · Research &amp; Projects</title>
+  <link rel="canonical" href="https://yweibs.github.io/">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#about">Yuhan Wei<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section id="about" class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer Science · HKUST</p>
+        <h1 id="name">Yuhan Wei</h1>
+        <p class="hero-intro">Working at the intersection of<br class="desktop-break"> <span>visual learning and AI systems.</span></p>
+        <p class="bio">I'm a Computer Science undergraduate at the Hong Kong University of Science and Technology, graduating in June 2027. I also spent Fall 2025 at Georgia Tech.</p>
+        <p class="bio">My work explores how models learn from synthetic medical images, how videos can become programmable physical worlds, and how AI agents can help people navigate research.</p>
+        <div class="hero-links">
+          <a class="button button-dark" href="mailto:yhcloud2026@163.com">Get in touch</a>
+          <a class="text-link" href="https://github.com/yweibs">GitHub</a>
+        </div>
+      </div>
+      <aside class="profile-panel" aria-label="Profile">
+        <!-- Optional portrait: set portrait in assets/site.js. The monogram is a fallback, not a generated photograph. -->
+        <div class="portrait-slot" data-media="portrait">
+          <div class="portrait-fallback" aria-hidden="true"><span class="portrait-monogram">YW</span><span class="portrait-rule"></span><span class="portrait-school">HONG KONG UNIVERSITY<br>OF SCIENCE AND TECHNOLOGY</span></div>
+        </div>
+        <p class="profile-caption">Hong Kong <span aria-hidden="true">/</span> Computer Science</p>
+      </aside>
+    </section>
+
+    <section id="research" class="section" aria-labelledby="research-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Research</p><h2 id="research-heading">Selected publication</h2></div>
+        <p class="section-aside">Learning from synthetic data.</p>
+      </div>
+      <article class="publication">
+        <figure class="publication-figure">
+          <a href="assets/images/rasd-framework.png" class="zoom-media" data-lightbox data-caption="RaSD framework — original figure from the preprint. Randomized synthesis produces image–mask pairs for prototype disentangling learning." aria-label="Enlarge the original RaSD framework figure">
+            <img src="assets/images/rasd-framework.png" alt="Original RaSD framework: randomized mask sampling, synthetic image generation, a backbone network, and prototype disentangling learning." width="1496" height="526" fetchpriority="high">
+            <span class="enlarge-label">View figure</span>
+          </a>
+          <figcaption>Randomized synthesis and prototype disentangling learning · Original figure from the <a href="https://arxiv.org/html/2602.12317v1#S4.F6">RaSD preprint</a></figcaption>
+        </figure>
+        <div class="publication-body">
+          <div class="publication-main">
+            <div class="publication-meta"><span class="pill">Co-first author</span><span>arXiv preprint · 2026</span></div>
+            <h3><a href="https://arxiv.org/abs/2602.12317">Free Lunch in Medical Image Foundation Model Pre-training via Randomized Synthesis and Disentanglement</a></h3>
+            <p class="authors"><strong>Yuhan Wei</strong>, Yuting He, Linshan Wu, Fuxiang Huang, Junlin Hou, Hao Chen</p>
+            <p>We pre-train medical image foundation models entirely on randomized synthetic data, then transfer them to real imaging tasks. The approach separates anatomical structure from appearance to learn representations that generalize across modalities.</p>
+            <p class="contribution"><span>My contribution</span> Developed the synthesis and pre-training workflow, ran downstream evaluations, and contributed to analysis and writing.</p>
+            <div class="resource-links" aria-label="Publication resources">
+              <a class="button button-outline" href="https://arxiv.org/abs/2602.12317">Paper</a>
+              <a class="button button-outline" href="https://github.com/yweibs/RaSD">Code</a>
+              <a class="button button-outline" href="https://huggingface.co/datasets/yweibs/RaSD_synthetic_data">Sample data</a>
+            </div>
+          </div>
+          <aside class="publication-stats" aria-label="Evaluation scope reported in the preprint">
+            <div><strong>6</strong><span>Imaging modalities</span></div>
+            <div><strong>48</strong><span>Datasets</span></div>
+            <div><strong>56</strong><span>Downstream tasks</span></div>
+          </aside>
+        </div>
+        <details class="publication-details">
+          <summary>Explore the study</summary>
+          <div class="study-content">
+            <div class="study-copy"><h4>From synthetic images to real tasks</h4><p>The pre-training data comprise 1.2 million 3D volumes and 9.6 million 2D images. The study evaluates transfer across CT, MRI, X-ray, ultrasound, fundus, and pathology imaging.</p><p>The original overview brings together the synthesis approach, learning framework, imaging modalities, and downstream comparisons.</p><a class="text-link" href="https://arxiv.org/html/2602.12317v1">Read the full study</a></div>
+            <figure><a href="assets/images/rasd-overview.png" class="zoom-media" data-lightbox data-caption="Original RaSD overview figure, reproduced from the preprint." aria-label="Enlarge the original RaSD study overview"><img src="assets/images/rasd-overview.png" width="1646" height="2041" alt="Original RaSD overview, comparing real and synthetic pre-training, presenting the framework, and summarizing downstream evaluations." loading="lazy"></a><figcaption>Original study overview · <a href="https://arxiv.org/html/2602.12317v1#S1.fig1">View in paper</a></figcaption></figure>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="projects-heading">Beyond the paper</h2></div><p class="section-aside">From research questions to working systems.</p></div>
+      <article class="project-row">
+        <figure class="project-visual world-visual">
+          <!-- Media slot supports an image, GIF, or video. Configure worldModel in assets/site.js. -->
+          <div class="project-media" data-media="worldModel"><img src="assets/images/world-model.svg" alt="System schematic: observed video frames are converted to a structured scene, then simulated using MuJoCo and rendered with Blender." width="720" height="480" loading="lazy"></div>
+          <figcaption data-caption-for="worldModel">System schematic · Video, scene, simulation</figcaption>
+        </figure>
+        <div class="project-copy">
+          <p class="project-category">World models · Research in progress</p>
+          <h3>From video to a programmable world</h3>
+          <p>A video shows what happened. A physical scene lets us change parameters and explore what could happen next.</p>
+          <p>I connect object segmentation and tracking with structured scene definitions, physical simulation, and rendering. The goal is to make predicted scene evolution inspectable and controllable.</p>
+          <dl class="project-facts"><div><dt>My work</dt><dd>Multi-frame perception, scene-format validation, and simulation integration.</dd></div><div><dt>With</dt><dd>Prof. Song Guo · HKUST · July 2026–present</dd></div></dl>
+          <ul class="tech-tags" aria-label="Tools"><li>Grounding DINO</li><li>SAM</li><li>MuJoCo</li><li>Blender</li></ul>
+          <details class="project-details"><summary>Inside the project</summary><p>The pipeline connects video perception to structured physical parameters. It uses a DeepSeek agent for scene definitions, validates their format, and supports changes to friction or external forces before simulating and rendering a scene.</p><div class="future-media" data-demo-slot="worldModel"><span class="media-symbol" aria-hidden="true">▷</span><strong>Video demonstration</strong><span>Preview forthcoming</span></div></details>
+        </div>
+      </article>
+
+      <article class="project-row">
+        <figure class="project-visual agent-visual">
+          <!-- Configure researchAgent in assets/site.js to replace the schematic with an actual interface capture. -->
+          <div class="project-media" data-media="researchAgent"><img src="assets/images/research-agent.svg" alt="Workflow schematic: research reports feed retrieval and knowledge graph pipelines, with evidence-linked answers and human-reviewed report updates." width="720" height="480" loading="lazy"></div>
+          <figcaption data-caption-for="researchAgent">Workflow schematic · Retrieval, evidence, updates</figcaption>
+        </figure>
+        <div class="project-copy">
+          <p class="project-category">AI engineering · Internship project</p>
+          <h3>Making research reports searchable</h3>
+          <p>Turning long reports into information people can retrieve, trace, and keep up to date.</p>
+          <p>I built retrieval-augmented question answering and knowledge graph features for research reports, alongside a timeline and incremental update mechanism.</p>
+          <dl class="project-facts"><div><dt>My work</dt><dd>Vector indexing, entity and relationship extraction, and updates with AI assessment and human confirmation.</dd></div><div><dt>Where</dt><dd>Beijing Huairou Science City Technology Service Co., Ltd. · July–August 2026</dd></div></dl>
+          <ul class="tech-tags" aria-label="Tools and methods"><li>PostgreSQL</li><li>pgvector</li><li>RAG</li><li>Knowledge graphs</li></ul>
+          <details class="project-details"><summary>Inside the project</summary><p>Retrieval helps locate supporting passages. The graph organizes report entities and their relationships. A report timeline tracks change, while partial rewriting combines AI assessment with manual confirmation.</p><div class="future-media" data-demo-slot="researchAgent"><span class="media-symbol" aria-hidden="true">▤</span><strong>Interface walkthrough</strong><span>Preview forthcoming</span></div></details>
+        </div>
+      </article>
+
+      <article class="project-row project-row-compact">
+        <figure class="project-visual fundus-visual">
+          <!-- Configure fundus in assets/site.js with real input / ground-truth / prediction comparisons. -->
+          <div class="project-media" data-media="fundus"><div class="fundus-placeholder"><span class="placeholder-label">Segmentation gallery</span><div class="comparison-slots" aria-hidden="true"><span></span><span></span><span></span></div><div class="comparison-labels" aria-hidden="true"><span>Input</span><span>Ground truth</span><span>Prediction</span></div><p>Examples forthcoming</p></div></div>
+          <figcaption data-caption-for="fundus">Reserved for actual segmentation results</figcaption>
+        </figure>
+        <div class="project-copy">
+          <p class="project-category">Medical vision · Georgia Tech</p>
+          <h3>Learning to segment retinal images</h3>
+          <p>Developed a Vision Transformer-based fundus segmentation model using STARE and DRIVE. I handled the segmentation workflow from preprocessing and model training to tuning and quantitative evaluation.</p>
+          <dl class="project-facts"><div><dt>With</dt><dd>Mahdi Roozbahani · September–December 2025</dd></div></dl>
+          <ul class="tech-tags" aria-label="Methods and datasets"><li>Vision Transformer</li><li>STARE</li><li>DRIVE</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="background" class="section" aria-labelledby="background-heading">
+      <div class="section-heading"><div><p class="eyebrow">A little more about me</p><h2 id="background-heading">Background</h2></div></div>
+      <div class="background-grid">
+        <div><h3 class="column-title">Education</h3>
+          <article class="timeline-item"><p class="date">2023–2027 · Expected</p><h4>Hong Kong University of Science and Technology</h4><p>BEng in Computer Science</p><p class="small-detail">GPA 4.108 / 4.3 · Rank 7 / 170</p></article>
+          <article class="timeline-item"><p class="date">Fall 2025</p><h4>Georgia Institute of Technology</h4><p>Exchange study</p><p class="small-detail">GPA 4.0 / 4.0</p></article>
+        </div>
+        <div><h3 class="column-title">Experience</h3>
+          <article class="timeline-item"><p class="date">2026 · HKUST</p><h4>Medical imaging &amp; scientific agents</h4><p>Explored pathology-oriented synthesis and scientific-agent workflows with Prof. Hao Chen.</p></article>
+          <article class="timeline-item"><p class="date">Summer 2026 · Beijing</p><h4>AI Developer Intern</h4><p>Beijing Huairou Science City Technology Service Co., Ltd.</p></article>
+          <article class="timeline-item"><p class="date">Summer 2023 · Shanghai</p><h4>AI Tester Intern</h4><p>Xiaochuan Creative (Shanghai) Network Technology Co., Ltd.</p></article>
+        </div>
+      </div>
+      <div class="recognition-grid">
+        <div><h3 class="column-title">Selected recognition</h3><ul class="recognition-list"><li><strong>National Second Prize</strong><span>11th National Biomedical Engineering Innovation Design Competition for College Students · 2026</span></li><li><strong>HKSAR Government Scholarship Fund</strong><span>2024–2025 &amp; 2025–2026</span></li><li><strong>The Joseph Lau Luen Huang Charitable Trust Scholarship</strong><span>2024–2025 &amp; 2025–2026</span></li><li><strong>Dean's List</strong><span>Fall 2023–2024, Fall 2024–2025 &amp; Spring 2025–2026</span></li></ul></div>
+        <div class="community"><h3 class="column-title">Outside the projects</h3><h4>Peer mentoring</h4><p>As a mentor in HKUST's COMP and CPEG Mentor Mentee Scheme, I supported seven students with coursework, time management, and academic and career planning.</p><p class="date">August 2025–June 2026</p><h4>Biomedical engineering competition</h4><p>Contributed literature review, proposal organization, and presentation to <em>Single to Multi</em>, a team project on generative modeling of cerebral blood flow.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div><p class="eyebrow">Contact</p><h2 id="contact-heading">Let's get in touch.</h2><p>For research, projects, or a conversation about AI.</p></div>
+      <div class="contact-links"><a href="mailto:yhcloud2026@163.com">yhcloud2026@163.com</a><a href="https://github.com/yweibs">github.com/yweibs</a></div>
+    </section>
+  </main>
+  <footer class="site-footer container"><span>Yuhan Wei</span><span>Research &amp; projects</span><a href="#about">Back to top</a></footer>
+  <dialog id="figure-dialog" aria-labelledby="figure-caption"><button class="dialog-close" type="button" aria-label="Close enlarged figure">Close</button><img id="figure-image" alt=""><p id="figure-caption"></p></dialog>
+</body>
+</html>
