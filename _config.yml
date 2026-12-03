@@ -6,10 +6,7 @@ repository: yweibs/yweibs.github.io
 author: Yuhan Wei
 lang: en
 
-theme: jekyll-theme-minimal
-markdown: kramdown
-show_downloads: false
-
 exclude:
   - README.md
   - CV.pdf
+  - index.md
