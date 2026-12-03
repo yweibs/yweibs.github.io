@@ -1,13 +1,13 @@
 'use strict';
 
+document.addEventListener('DOMContentLoaded', () => {
+
 // Optional real media. Use a relative image / GIF / MP4 / WebM path and a descriptive caption.
 // Example: worldModel: { src: 'assets/images/world-model-demo.mp4', alt: 'Observed clip and simulated continuation', caption: 'Observed video and MuJoCo continuation' }
 // Null entries retain the explicitly labelled schematic or empty gallery.
 const projectMedia = {
-  portrait: null,
   worldModel: null,
-  researchAgent: null,
-  fundus: null
+  researchAgent: null
 };
 
 for (const [key, media] of Object.entries(projectMedia)) {
@@ -42,8 +42,10 @@ if (figureDialog && typeof figureDialog.showModal === 'function') {
     link.addEventListener('click', event => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      image.src = link.href;
-      image.alt = link.querySelector('img')?.alt || 'Enlarged research figure';
+      const sourceImage = link.querySelector('img');
+      if (!sourceImage) return;
+      image.src = sourceImage.currentSrc || sourceImage.src;
+      image.alt = sourceImage.alt || 'Enlarged research figure';
       caption.textContent = link.dataset.caption || '';
       figureDialog.showModal();
     });
@@ -70,3 +72,5 @@ if ('IntersectionObserver' in window) {
   }, { rootMargin: '-15% 0px -45% 0px', threshold: [0, 0.1, 0.5] });
   sections.forEach(section => observer.observe(section));
 }
+
+});
