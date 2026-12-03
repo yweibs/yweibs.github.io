@@ -1,0 +1,15 @@
+title: Yuhan Wei
+description: Computer Science undergraduate at HKUST. Medical imaging, generative AI, world models, and LLM-based agents.
+url: "https://yweibs.github.io"
+baseurl: ""
+repository: yweibs/yweibs.github.io
+author: Yuhan Wei
+lang: en
+
+theme: jekyll-theme-minimal
+markdown: kramdown
+show_downloads: false
+
+exclude:
+  - README.md
+  - CV.pdf
